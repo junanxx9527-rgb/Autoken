@@ -1,0 +1,9 @@
+[project]
+name = "autoken"
+version = "0.3.0"
+description = "Local-first inference capacity allocator"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+autoken = "autoken.cli:main"

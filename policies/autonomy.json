@@ -1,0 +1,28 @@
+{
+  "allowed_without_confirmation": [
+    "read_public_sources",
+    "analyze_local_project_files",
+    "create_local_drafts",
+    "run_local_tests",
+    "evaluate_and_archive_local_artifacts"
+  ],
+  "requires_confirmation": [
+    "register_account",
+    "submit_competition_entry",
+    "publish_content",
+    "accept_terms",
+    "spend_money",
+    "receive_payment",
+    "send_personal_information",
+    "connect_real_api_key"
+  ],
+  "prohibited": [
+    "account_farming",
+    "rate_limit_evasion",
+    "credential_theft",
+    "spam",
+    "deceptive_monetization",
+    "use_of_credits_without_authorization"
+  ]
+}
+

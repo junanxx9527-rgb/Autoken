@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+state/*.db
+workspaces/
+config/providers.local.json
+config/*.local.json

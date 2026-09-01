@@ -1,0 +1,39 @@
+{
+  "providers": [
+    {
+      "id": "openai-primary",
+      "name": "OpenAI API 额度",
+      "adapter": "openai-responses",
+      "base_url": "https://api.openai.com/v1",
+      "endpoint": "/responses",
+      "model": "replace-with-an-available-model",
+      "api_key_env": "AUTOKEN_OPENAI_API_KEY",
+      "capability": 5,
+      "remaining_units": 100000,
+      "reserve_units": 30000,
+      "trust_level": "high",
+      "source_type": "user-authorized-api",
+      "data_policy": "Only data approved for this provider may be sent.",
+      "timeout_seconds": 180,
+      "enabled": false
+    },
+    {
+      "id": "compatible-secondary",
+      "name": "兼容接口赠送额度",
+      "adapter": "openai-compatible-chat",
+      "base_url": "https://api.example.com/v1",
+      "endpoint": "/chat/completions",
+      "model": "replace-with-provider-model",
+      "api_key_env": "AUTOKEN_SECONDARY_API_KEY",
+      "capability": 2,
+      "remaining_units": 50000,
+      "reserve_units": 5000,
+      "trust_level": "low",
+      "source_type": "public-trial",
+      "data_policy": "Public and non-sensitive tasks only.",
+      "timeout_seconds": 120,
+      "enabled": false
+    }
+  ]
+}
+
